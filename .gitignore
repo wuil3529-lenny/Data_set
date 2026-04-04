@@ -1,8 +1,0 @@
-# Temporary files
-~$*
-*.tmp
-*.log
-
-# OS files
-Thumbs.db
-.DS_Store
