@@ -1,0 +1,7 @@
+names:
+- head
+- helmet
+- person
+nc: 3
+train: C:\Users\admin\Downloads\archive\yolo_dataset\train\images
+val: C:\Users\admin\Downloads\archive\yolo_dataset\val\images
